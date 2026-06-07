@@ -6,7 +6,8 @@ const publications = [
     venue: "PhD Thesis, University of Amsterdam & Netherlands Cancer Institute",
     type: "thesis",
     links: [
-      { label: "Thesis defense (NKI)", url: "https://www.nki.nl/news-events/calendar/thesis-defense-george-yiasemis" }
+      { label: "UvA DARE", url: "https://dare.uva.nl/id/321d26e1-6adc-4493-a6e3-70985406b41a" },
+      { label: "PDF", url: "https://pure.uva.nl/ws/files/307990896/Thesis.pdf" }
     ]
   },
   {
@@ -16,9 +17,8 @@ const publications = [
     venue: "Medical Imaging with Deep Learning (MIDL), PMLR 315:1285–1324",
     type: "conference",
     links: [
-      { label: "Paper (PMLR)", url: "https://proceedings.mlr.press/v315/yiasemis26a.html" },
-      { label: "PDF", url: "https://raw.githubusercontent.com/mlresearch/v315/main/assets/yiasemis26a/yiasemis26a.pdf" },
-      { label: "OpenReview", url: "https://openreview.net/forum?id=0yrf87zVf2" }
+      { label: "Paper", url: "https://proceedings.mlr.press/v315/yiasemis26a.html" },
+      { label: "PDF", url: "https://raw.githubusercontent.com/mlresearch/v315/main/assets/yiasemis26a/yiasemis26a.pdf" }
     ]
   },
   {
@@ -28,10 +28,8 @@ const publications = [
     venue: "Medical Imaging with Deep Learning (MIDL), PMLR 315:754–780",
     type: "conference",
     links: [
-      { label: "Paper (PMLR)", url: "https://proceedings.mlr.press/v315/moriakov26a.html" },
-      { label: "PDF", url: "https://raw.githubusercontent.com/mlresearch/v315/main/assets/moriakov26a/moriakov26a.pdf" },
-      { label: "OpenReview", url: "https://openreview.net/forum?id=qNjleGZJis" },
-      { label: "Code", url: "https://github.com/NKI-AI/direct/blob/nuconv/direct/nn/conv/modulated_conv.py" }
+      { label: "Paper", url: "https://proceedings.mlr.press/v315/moriakov26a.html" },
+      { label: "PDF", url: "https://raw.githubusercontent.com/mlresearch/v315/main/assets/moriakov26a/moriakov26a.pdf" }
     ]
   },
   {
@@ -41,7 +39,7 @@ const publications = [
     venue: "arXiv preprint arXiv:2604.11348",
     type: "preprint",
     links: [
-      { label: "arXiv", url: "https://arxiv.org/abs/2604.11348" },
+      { label: "Paper", url: "https://arxiv.org/abs/2604.11348" },
       { label: "PDF", url: "https://arxiv.org/pdf/2604.11348" }
     ]
   },
@@ -53,7 +51,7 @@ const publications = [
     type: "journal",
     links: [
       { label: "Paper", url: "https://link.springer.com/article/10.1007/s00330-026-12479-7" },
-      { label: "DOI", url: "https://doi.org/10.1007/s00330-026-12479-7" }
+      { label: "PDF", url: "https://doi.org/10.1007/s00330-026-12479-7" }
     ]
   },
   {
@@ -63,11 +61,9 @@ const publications = [
     venue: "Medical Imaging with Deep Learning (MIDL), PMLR 315:726–753",
     type: "conference",
     links: [
-      { label: "Paper (PMLR)", url: "https://proceedings.mlr.press/v315/veenboer26a.html" },
+      { label: "Paper", url: "https://proceedings.mlr.press/v315/veenboer26a.html" },
       { label: "PDF", url: "https://raw.githubusercontent.com/mlresearch/v315/main/assets/veenboer26a/veenboer26a.pdf" },
-      { label: "arXiv", url: "https://arxiv.org/abs/2512.00872" },
-      { label: "OpenReview", url: "https://openreview.net/forum?id=LX8J7aHzz1" },
-      { label: "Model", url: "https://huggingface.co/fomofo/tap-ct-b-3d" }
+      { label: "arXiv", url: "https://arxiv.org/abs/2512.00872" }
     ]
   },
   {
@@ -77,22 +73,21 @@ const publications = [
     venue: "Magnetic Resonance Imaging, 115, 110266",
     type: "journal",
     links: [
-      { label: "Journal", url: "https://doi.org/10.1016/j.mri.2024.07.003" },
-      { label: "arXiv", url: "https://arxiv.org/abs/2309.09954" },
-      { label: "Code (DIRECT)", url: "https://github.com/NKI-AI/direct" }
+      { label: "Paper", url: "https://www.sciencedirect.com/science/article/pii/S0730725X24002479" },
+      { label: "PDF", url: "https://doi.org/10.1016/j.mri.2024.110266" },
+      { label: "arXiv", url: "https://arxiv.org/abs/2309.09954" }
     ]
   },
   {
     year: 2025,
     title: "Joint Supervised and Self-supervised Learning for MRI Reconstruction",
     authors: "George Yiasemis, Nikita Moriakov, Clara I. Sánchez, Jan-Jakob Sonke, Jonas Teuwen",
-    venue: "Medical Imaging with Deep Learning (MIDL)",
+    venue: "Medical Imaging with Deep Learning (MIDL), PMLR 301:1771–1794",
     type: "conference",
     links: [
-      { label: "Paper (ML Anthology)", url: "https://mlanthology.org/midl/2025/yiasemis2025midl-joint/" },
-      { label: "OpenReview", url: "https://openreview.net/forum?id=pNXQ0yzn9b" },
-      { label: "arXiv", url: "https://arxiv.org/abs/2311.15856" },
-      { label: "Code", url: "https://github.com/NKI-AI/direct" }
+      { label: "Paper", url: "https://proceedings.mlr.press/v301/yiasemis26a.html" },
+      { label: "PDF", url: "https://raw.githubusercontent.com/mlresearch/v301/main/assets/yiasemis26a/yiasemis26a.pdf" },
+      { label: "arXiv", url: "https://arxiv.org/abs/2311.15856" }
     ]
   },
   {
@@ -102,7 +97,7 @@ const publications = [
     venue: "Medical Imaging with Deep Learning — Short Papers (MIDL)",
     type: "conference",
     links: [
-      { label: "OpenReview", url: "https://openreview.net/forum?id=I13Y1nU6gs" },
+      { label: "Paper", url: "https://openreview.net/forum?id=I13Y1nU6gs" },
       { label: "PDF", url: "https://openreview.net/pdf?id=I13Y1nU6gs" }
     ]
   },
@@ -113,8 +108,8 @@ const publications = [
     venue: "Medical Image Analysis, 101, 103485",
     type: "journal",
     links: [
-      { label: "Journal", url: "https://doi.org/10.1016/j.media.2024.103485" },
-      { label: "ScienceDirect", url: "https://www.sciencedirect.com/science/article/pii/S136184152400226X" }
+      { label: "Paper", url: "https://www.sciencedirect.com/science/article/pii/S136184152400226X" },
+      { label: "PDF", url: "https://doi.org/10.1016/j.media.2024.103485" }
     ]
   },
   {
@@ -124,9 +119,8 @@ const publications = [
     venue: "IEEE Transactions on Medical Imaging",
     type: "journal",
     links: [
-      { label: "DOI", url: "https://doi.org/10.1109/TMI.2025.3641610" },
-      { label: "arXiv", url: "https://arxiv.org/abs/2503.03971" },
-      { label: "Challenge", url: "https://cmrxrecon.github.io/2024/" }
+      { label: "Paper", url: "https://doi.org/10.1109/TMI.2025.3641610" },
+      { label: "arXiv", url: "https://arxiv.org/abs/2503.03971" }
     ]
   },
   {
@@ -136,8 +130,8 @@ const publications = [
     venue: "European Journal of Radiology Artificial Intelligence, 2, 100017",
     type: "journal",
     links: [
-      { label: "Journal", url: "https://www.sciencedirect.com/science/article/pii/S3050577125000155" },
-      { label: "DOI", url: "https://doi.org/10.1016/j.ejrad.2025.100017" }
+      { label: "Paper", url: "https://www.sciencedirect.com/science/article/pii/S3050577125000155" },
+      { label: "PDF", url: "https://doi.org/10.1016/j.ejrad.2025.100017" }
     ]
   },
   {
@@ -147,7 +141,7 @@ const publications = [
     venue: "ISMRM Annual Meeting 2025 (abstract)",
     type: "conference",
     links: [
-      { label: "ISMRM abstract", url: "https://archive.ismrm.org/2025/2649.html" }
+      { label: "Paper", url: "https://archive.ismrm.org/2025/2649.html" }
     ]
   },
   {
@@ -157,8 +151,8 @@ const publications = [
     venue: "Magnetic Resonance Imaging, 107, 33–46",
     type: "journal",
     links: [
-      { label: "Journal", url: "https://doi.org/10.1016/j.mri.2023.11.004" },
-      { label: "ScienceDirect", url: "https://www.sciencedirect.com/science/article/pii/S0730725X23003187" }
+      { label: "Paper", url: "https://www.sciencedirect.com/science/article/pii/S0730725X23003187" },
+      { label: "PDF", url: "https://doi.org/10.1016/j.mri.2023.11.004" }
     ]
   },
   {
@@ -168,7 +162,7 @@ const publications = [
     venue: "arXiv preprint arXiv:2411.18249",
     type: "preprint",
     links: [
-      { label: "arXiv", url: "https://arxiv.org/abs/2411.18249" },
+      { label: "Paper", url: "https://arxiv.org/abs/2411.18249" },
       { label: "PDF", url: "https://arxiv.org/pdf/2411.18249" }
     ]
   },
@@ -179,9 +173,9 @@ const publications = [
     venue: "STACOM 2024 (MICCAI Workshop), LNCS 15448, 183–192",
     type: "conference",
     links: [
-      { label: "arXiv", url: "https://arxiv.org/abs/2411.01291" },
-      { label: "Springer", url: "https://link.springer.com/chapter/10.1007/978-3-031-87756-8_17" },
-      { label: "STACOM", url: "https://stacom.github.io/stacom2024/papers/" }
+      { label: "Paper", url: "https://link.springer.com/chapter/10.1007/978-3-031-87756-8_17" },
+      { label: "PDF", url: "https://arxiv.org/pdf/2411.01291" },
+      { label: "arXiv", url: "https://arxiv.org/abs/2411.01291" }
     ]
   },
   {
@@ -191,8 +185,8 @@ const publications = [
     venue: "MICCAI CMRxRecon Challenge, Marrakesh, Morocco",
     type: "challenge",
     links: [
-      { label: "Challenge", url: "https://cmrxrecon.github.io/2024/" },
-      { label: "DIRECT", url: "https://github.com/NKI-AI/direct" }
+      { label: "Method paper", url: "https://arxiv.org/abs/2411.01291" },
+      { label: "Challenge report", url: "https://doi.org/10.1109/TMI.2025.3641610" }
     ]
   },
   {
@@ -202,10 +196,9 @@ const publications = [
     venue: "STACOM 2023 (MICCAI Workshop), LNCS, 479–490",
     type: "conference",
     links: [
-      { label: "arXiv", url: "https://arxiv.org/abs/2310.06628" },
-      { label: "Springer", url: "https://doi.org/10.1007/978-3-031-52448-6_45" },
-      { label: "STACOM", url: "https://stacom.github.io/stacom2023/" },
-      { label: "Docs (DIRECT)", url: "https://docs.aiforoncology.nl/direct/cmrxrecon.html" }
+      { label: "Paper", url: "https://link.springer.com/chapter/10.1007/978-3-031-52448-6_45" },
+      { label: "PDF", url: "https://arxiv.org/pdf/2310.06628" },
+      { label: "arXiv", url: "https://arxiv.org/abs/2310.06628" }
     ]
   },
   {
@@ -215,8 +208,8 @@ const publications = [
     venue: "MICCAI CMRxRecon Challenge, Vancouver, Canada",
     type: "challenge",
     links: [
-      { label: "Challenge", url: "https://cmrxrecon.github.io/2023/" },
-      { label: "DIRECT", url: "https://github.com/NKI-AI/direct" }
+      { label: "Method paper", url: "https://arxiv.org/abs/2310.06628" },
+      { label: "Challenge report", url: "https://doi.org/10.1016/j.media.2024.103485" }
     ]
   },
   {
@@ -226,10 +219,9 @@ const publications = [
     venue: "IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), 732–741",
     type: "conference",
     links: [
-      { label: "Paper (CVPR)", url: "https://openaccess.thecvf.com/content/CVPR2022/html/Yiasemis_Recurrent_Variational_Network_A_Deep_Learning_Inverse_Problem_Solver_Applied_CVPR_2022_paper.html" },
+      { label: "Paper", url: "https://openaccess.thecvf.com/content/CVPR2022/html/Yiasemis_Recurrent_Variational_Network_A_Deep_Learning_Inverse_Problem_Solver_Applied_CVPR_2022_paper.html" },
       { label: "PDF", url: "https://openaccess.thecvf.com/content/CVPR2022/papers/Yiasemis_Recurrent_Variational_Network_A_Deep_Learning_Inverse_Problem_Solver_Applied_CVPR_2022_paper.pdf" },
-      { label: "arXiv", url: "https://arxiv.org/abs/2111.09639" },
-      { label: "Code (DIRECT)", url: "https://github.com/NKI-AI/direct" }
+      { label: "arXiv", url: "https://arxiv.org/abs/2111.09639" }
     ]
   },
   {
@@ -239,10 +231,9 @@ const publications = [
     venue: "Journal of Open Source Software, 7(73), 4278",
     type: "software",
     links: [
-      { label: "Paper (JOSS)", url: "https://joss.theoj.org/papers/10.21105/joss.04278" },
-      { label: "DOI", url: "https://doi.org/10.21105/joss.04278" },
-      { label: "GitHub", url: "https://github.com/NKI-AI/direct" },
-      { label: "Docs", url: "https://docs.aiforoncology.nl/direct/" }
+      { label: "Paper", url: "https://joss.theoj.org/papers/10.21105/joss.04278" },
+      { label: "PDF", url: "https://doi.org/10.21105/joss.04278" },
+      { label: "GitHub", url: "https://github.com/NKI-AI/direct" }
     ]
   },
   {
@@ -252,8 +243,8 @@ const publications = [
     venue: "SPIE Medical Imaging 2022: Physics of Medical Imaging, 12031, 801–810",
     type: "conference",
     links: [
-      { label: "SPIE", url: "https://doi.org/10.1117/12.2613039" },
-      { label: "Proceedings", url: "https://www.spiedigitallibrary.org/conference-proceedings-of-spie/12031/2613039/Deep-MRI-reconstruction-with-radial-subsampling/10.1117/12.2613039.short" }
+      { label: "Paper", url: "https://www.spiedigitallibrary.org/conference-proceedings-of-spie/12031/2613039/Deep-MRI-reconstruction-with-radial-subsampling/10.1117/12.2613039.short" },
+      { label: "PDF", url: "https://doi.org/10.1117/12.2613039" }
     ]
   },
   {
@@ -264,7 +255,7 @@ const publications = [
     type: "journal",
     links: [
       { label: "Paper", url: "https://www.frontiersin.org/journals/neuroscience/articles/10.3389/fnins.2022.919186/full" },
-      { label: "DOI", url: "https://doi.org/10.3389/fnins.2022.919186" }
+      { label: "PDF", url: "https://doi.org/10.3389/fnins.2022.919186" }
     ]
   },
   {
@@ -274,8 +265,8 @@ const publications = [
     venue: "Calgary-Campinas & FastMRI Challenge, Calgary, Canada",
     type: "challenge",
     links: [
-      { label: "DIRECT", url: "https://github.com/NKI-AI/direct" },
-      { label: "Challenge paper", url: "https://doi.org/10.3389/fnins.2022.919186" }
+      { label: "Challenge report", url: "https://www.frontiersin.org/journals/neuroscience/articles/10.3389/fnins.2022.919186/full" },
+      { label: "DIRECT paper", url: "https://joss.theoj.org/papers/10.21105/joss.04278" }
     ]
   }
 ];
