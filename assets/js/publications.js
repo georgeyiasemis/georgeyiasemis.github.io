@@ -73,8 +73,7 @@ const publications = [
     venue: "Magnetic Resonance Imaging, 115, 110266",
     type: "journal",
     links: [
-      { label: "Paper", url: "https://www.sciencedirect.com/science/article/pii/S0730725X24002479" },
-      { label: "PDF", url: "https://doi.org/10.1016/j.mri.2024.110266" },
+      { label: "Paper", url: "https://doi.org/10.1016/j.mri.2024.110266" },
       { label: "arXiv", url: "https://arxiv.org/abs/2309.09954" }
     ]
   },
@@ -108,8 +107,7 @@ const publications = [
     venue: "Medical Image Analysis, 101, 103485",
     type: "journal",
     links: [
-      { label: "Paper", url: "https://www.sciencedirect.com/science/article/pii/S136184152400226X" },
-      { label: "PDF", url: "https://doi.org/10.1016/j.media.2024.103485" }
+      { label: "Paper", url: "https://doi.org/10.1016/j.media.2025.103485" }
     ]
   },
   {
@@ -130,8 +128,7 @@ const publications = [
     venue: "European Journal of Radiology Artificial Intelligence, 2, 100017",
     type: "journal",
     links: [
-      { label: "Paper", url: "https://www.sciencedirect.com/science/article/pii/S3050577125000155" },
-      { label: "PDF", url: "https://doi.org/10.1016/j.ejrad.2025.100017" }
+      { label: "Paper", url: "https://doi.org/10.1016/j.ejrai.2025.100017" }
     ]
   },
   {
@@ -151,8 +148,7 @@ const publications = [
     venue: "Magnetic Resonance Imaging, 107, 33–46",
     type: "journal",
     links: [
-      { label: "Paper", url: "https://www.sciencedirect.com/science/article/pii/S0730725X23003187" },
-      { label: "PDF", url: "https://doi.org/10.1016/j.mri.2023.11.004" }
+      { label: "Paper", url: "https://doi.org/10.1016/j.mri.2023.12.012" }
     ]
   },
   {
@@ -173,7 +169,7 @@ const publications = [
     venue: "STACOM 2024 (MICCAI Workshop), LNCS 15448, 183–192",
     type: "conference",
     links: [
-      { label: "Paper", url: "https://link.springer.com/chapter/10.1007/978-3-031-87756-8_17" },
+      { label: "Paper", url: "https://link.springer.com/chapter/10.1007/978-3-031-87756-8_18" },
       { label: "PDF", url: "https://arxiv.org/pdf/2411.01291" },
       { label: "arXiv", url: "https://arxiv.org/abs/2411.01291" }
     ]
@@ -209,7 +205,7 @@ const publications = [
     type: "challenge",
     links: [
       { label: "Method paper", url: "https://arxiv.org/abs/2310.06628" },
-      { label: "Challenge report", url: "https://doi.org/10.1016/j.media.2024.103485" }
+      { label: "Challenge report", url: "https://doi.org/10.1016/j.media.2025.103485" }
     ]
   },
   {
@@ -243,8 +239,8 @@ const publications = [
     venue: "SPIE Medical Imaging 2022: Physics of Medical Imaging, 12031, 801–810",
     type: "conference",
     links: [
-      { label: "Paper", url: "https://www.spiedigitallibrary.org/conference-proceedings-of-spie/12031/2613039/Deep-MRI-reconstruction-with-radial-subsampling/10.1117/12.2613039.short" },
-      { label: "PDF", url: "https://doi.org/10.1117/12.2613039" }
+      { label: "Paper", url: "https://doi.org/10.1117/12.2609876" },
+      { label: "arXiv", url: "https://arxiv.org/abs/2108.07619" }
     ]
   },
   {

@@ -222,6 +222,7 @@ section {
 
 section.section-alt,
 #about,
+#news,
 #experience,
 #awards {
   background: var(--bg-alt);
@@ -332,6 +333,116 @@ section.section-alt,
   color: var(--accent);
   font-weight: 700;
   font-size: 1.15rem;
+}
+
+/* News & highlights */
+.news-grid {
+  display: grid;
+  gap: 2rem;
+}
+
+.news-card {
+  display: grid;
+  grid-template-columns: minmax(240px, 0.95fr) 1.05fr;
+  gap: 0;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  overflow: hidden;
+  box-shadow: var(--shadow);
+  transition: box-shadow 0.25s, border-color 0.2s;
+}
+
+.news-card:hover {
+  box-shadow: var(--shadow-lg);
+  border-color: rgba(22, 120, 160, 0.25);
+}
+
+.news-card-image {
+  display: block;
+  background: #eef2f7;
+  overflow: hidden;
+  min-height: 220px;
+}
+
+.news-card-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+  transition: transform 0.35s ease;
+}
+
+.news-card:hover .news-card-image img {
+  transform: scale(1.02);
+}
+
+.news-card-body {
+  padding: 1.75rem 2rem;
+  display: flex;
+  flex-direction: column;
+}
+
+.news-card-meta {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 0.65rem;
+  font-size: 0.88rem;
+  color: var(--text-muted);
+}
+
+.news-tag {
+  display: inline-block;
+  padding: 0.15rem 0.55rem;
+  border-radius: 999px;
+  background: var(--accent-soft);
+  color: var(--accent);
+  font-weight: 600;
+  font-size: 0.75rem;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+}
+
+.news-card h3 {
+  margin: 0 0 0.85rem;
+  font-size: 1.35rem;
+  line-height: 1.3;
+}
+
+.news-card p {
+  margin: 0 0 0.85rem;
+  color: var(--text-muted);
+  font-size: 0.98rem;
+  line-height: 1.65;
+}
+
+.news-card p:last-of-type {
+  margin-bottom: 0;
+}
+
+.news-card-note {
+  font-size: 0.88rem !important;
+  font-style: italic;
+}
+
+.news-card-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.25rem;
+  margin-top: 1.25rem;
+  padding-top: 1.15rem;
+  border-top: 1px solid var(--border);
+}
+
+.news-card-links a {
+  font-weight: 600;
+  font-size: 0.95rem;
+  text-decoration: none;
+}
+
+.news-card-links a:hover {
+  text-decoration: underline;
 }
 
 /* DIRECT showcase */
@@ -984,5 +1095,18 @@ section.section-alt,
 
   .direct-stats {
     gap: 1.25rem;
+  }
+
+  .news-card {
+    grid-template-columns: 1fr;
+  }
+
+  .news-card-image {
+    min-height: 180px;
+    max-height: 240px;
+  }
+
+  .news-card-body {
+    padding: 1.5rem;
   }
 }
