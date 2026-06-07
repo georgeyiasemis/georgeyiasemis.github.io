@@ -450,7 +450,63 @@ section:nth-child(even) {
   margin-top: 0;
 }
 
-/* Resume page */
+/* CV page */
+.cv-page .cv-body {
+  max-width: 800px;
+}
+
+.cv-entry {
+  margin-bottom: 1.75rem;
+}
+
+.cv-entry-header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 0.5rem 1.5rem;
+  margin-bottom: 0.25rem;
+}
+
+.cv-date {
+  font-size: 0.9rem;
+  color: var(--accent);
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.cv-list-compact {
+  margin: 0;
+  padding-left: 1.25rem;
+}
+
+.cv-list-compact li {
+  margin-bottom: 0.5rem;
+}
+
+.cv-honors-note {
+  color: var(--text-muted);
+  font-size: 0.95rem;
+}
+
+@media print {
+  .site-header,
+  .site-footer,
+  .nav-toggle {
+    display: none !important;
+  }
+
+  .cv-page section {
+    padding: 0.5rem 0;
+  }
+
+  body {
+    background: white;
+    font-size: 11pt;
+  }
+}
+
+/* Legacy resume actions (unused) */
 .resume-actions {
   display: flex;
   flex-wrap: wrap;
