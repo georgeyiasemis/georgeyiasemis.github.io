@@ -19,4 +19,19 @@ document.addEventListener("DOMContentLoaded", () => {
       link.classList.add("active");
     }
   });
+
+  document.querySelectorAll("[data-github-stars]").forEach(async el => {
+    const repo = el.dataset.githubStars;
+    if (!repo) return;
+    try {
+      const res = await fetch(`https://api.github.com/repos/${repo}`);
+      if (!res.ok) return;
+      const data = await res.json();
+      if (typeof data.stargazers_count === "number") {
+        el.textContent = data.stargazers_count.toLocaleString();
+      }
+    } catch {
+      /* keep fallback count from HTML */
+    }
+  });
 });
