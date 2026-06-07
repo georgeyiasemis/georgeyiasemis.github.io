@@ -8,7 +8,7 @@
   <title>George Yiasemis | AI Researcher</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Source+Serif+4:ital,opsz,wght@0,8..60,600;0,8..60,700;1,8..60,400&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
@@ -30,12 +30,16 @@
   </header>
 
   <main>
-    <section class="hero">
+    <section class="hero hero-home">
+      <div class="hero-bg" aria-hidden="true"></div>
       <div class="container hero-grid">
-        <img src="assets/images/george-yiasemis.png" alt="George Yiasemis" class="profile-photo" width="280" height="280">
+        <div class="hero-photo-wrap">
+          <img src="assets/images/george-yiasemis.png" alt="George Yiasemis" class="profile-photo" width="280" height="280">
+        </div>
         <div class="hero-content">
+          <p class="hero-eyebrow">Postdoctoral AI Researcher · Amsterdam</p>
           <h1>George Yiasemis</h1>
-          <p class="tagline">Postdoctoral AI Researcher · Medical Imaging · Foundation Models</p>
+          <p class="tagline">Medical Imaging · Foundation Models · Inverse Problems</p>
           <p class="affiliation">
             <a href="https://aiforoncology.nl/" target="_blank" rel="noopener">AI for Oncology Lab</a> ·
             <a href="https://www.nki.nl/" target="_blank" rel="noopener">Netherlands Cancer Institute</a> ·
@@ -96,6 +100,7 @@
     <section id="about">
       <div class="container">
         <div class="section-header">
+          <span class="section-eyebrow">Profile</span>
           <h2>About Me</h2>
           <p>
             AI engineer and researcher with over six years of experience in deep learning, computer vision, foundation models,
@@ -141,12 +146,13 @@
     <section id="news" class="section-alt">
       <div class="container">
         <div class="section-header">
+          <span class="section-eyebrow">Updates</span>
           <h2>News & Highlights</h2>
           <p>Recent updates from conferences, milestones, and ongoing research.</p>
         </div>
 
-        <div class="news-grid">
-          <article class="news-card">
+        <div class="news-grid reveal-group">
+          <article class="news-card reveal">
             <a href="assets/images/news-ismrm2026-poster.png" class="news-card-image" target="_blank" rel="noopener" aria-label="View ISMRM 2026 poster (full size)">
               <img src="assets/images/news-ismrm2026-poster.png" alt="ISMRM 2026 digital poster: Joint Optimization of Acquisition, Reconstruction, and Registration for Dynamic Cardiac MRI" loading="lazy" width="1024" height="514">
             </a>
@@ -174,7 +180,7 @@
             </div>
           </article>
 
-          <article class="news-card">
+          <article class="news-card reveal">
             <a href="https://aiforoncology.nl/news/2026-04-01/george-yiasemis-obtained-his-phd/" class="news-card-image" target="_blank" rel="noopener" aria-label="Read PhD news on AI for Oncology Lab">
               <img src="assets/images/news-phd-defense.jpg" alt="George Yiasemis at his PhD defense, April 2026" loading="lazy" width="800" height="400">
             </a>
@@ -207,7 +213,12 @@
 
     <section id="direct" class="direct-section">
       <div class="container">
-        <div class="direct-showcase">
+        <div class="section-header">
+          <span class="section-eyebrow">Open Source</span>
+          <h2>DIRECT Toolkit</h2>
+          <p class="section-header-note">Lead developer · NKI-AI</p>
+        </div>
+        <div class="direct-showcase reveal">
           <div class="direct-showcase-content">
             <span class="direct-label">Open Source · Lead Developer</span>
             <h2 class="direct-title">DIRECT</h2>
@@ -252,12 +263,13 @@
     <section id="research">
       <div class="container">
         <div class="section-header">
+          <span class="section-eyebrow">Research</span>
           <h2>Selected Papers</h2>
           <p>Peer-reviewed and preprint work on accelerated MRI, adaptive sampling, and inverse problems.</p>
         </div>
 
-        <div class="paper-grid">
-          <article class="paper-card">
+        <div class="paper-grid reveal-group">
+          <article class="paper-card reveal">
             <div class="paper-card-figure">
               <img src="assets/images/research/recurrentvarnet-teaser.png" alt="Recurrent Variational Network architecture and accelerated MRI reconstructions" loading="lazy" width="846" height="468">
             </div>
@@ -281,7 +293,7 @@
             </div>
           </article>
 
-          <article class="paper-card">
+          <article class="paper-card reveal">
             <div class="paper-card-figure">
               <img src="assets/images/research/e2e-optimization-diagram.png" alt="End-to-end framework for adaptive k-space sampling, reconstruction, and registration in dynamic MRI" loading="lazy" width="1279" height="554">
             </div>
@@ -306,7 +318,7 @@
             </div>
           </article>
 
-          <article class="paper-card">
+          <article class="paper-card reveal">
             <div class="paper-card-figure">
               <img src="assets/images/research/vsharp-figure.png" alt="vSHARP multi-coil MRI reconstruction results on Calgary-Campinas data" loading="lazy" width="1200" height="800">
             </div>
@@ -330,7 +342,7 @@
             </div>
           </article>
 
-          <article class="paper-card">
+          <article class="paper-card reveal">
             <div class="paper-card-figure">
               <img src="assets/images/research/tapct-figure.png" alt="TAP-CT qualitative segmentation results on CT volumes" loading="lazy" width="1200" height="675">
             </div>
@@ -362,6 +374,7 @@
     <section id="experience">
       <div class="container">
         <div class="section-header">
+          <span class="section-eyebrow">Career</span>
           <h2>Experience</h2>
         </div>
         <div class="timeline">
@@ -390,6 +403,7 @@
     <section id="education">
       <div class="container">
         <div class="section-header">
+          <span class="section-eyebrow">Background</span>
           <h2>Education</h2>
         </div>
         <div class="timeline">
@@ -423,6 +437,7 @@
     <section id="awards">
       <div class="container">
         <div class="section-header">
+          <span class="section-eyebrow">Recognition</span>
           <h2>Honors & Awards</h2>
         </div>
         <div class="awards-grid">
@@ -463,6 +478,7 @@
     <section id="interests">
       <div class="container">
         <div class="section-header">
+          <span class="section-eyebrow">Life</span>
           <h2>Beyond Research</h2>
           <p>Outside of work, I enjoy running, swimming, gym, skiing, pilates, cooking, reading fiction, and travelling. I thrive in collaborative settings and value multidisciplinary teamwork across research labs and hospitals.</p>
         </div>
