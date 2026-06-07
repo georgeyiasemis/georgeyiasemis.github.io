@@ -205,54 +205,146 @@
       </div>
     </section>
 
+    <section id="direct" class="direct-section">
+      <div class="container">
+        <div class="direct-showcase">
+          <div class="direct-showcase-content">
+            <span class="direct-label">Open Source · Lead Developer</span>
+            <h2 class="direct-title">DIRECT</h2>
+            <p class="direct-subtitle">Deep Image REConstruction Toolkit</p>
+            <p class="direct-desc">
+              End-to-end PyTorch pipeline for imaging inverse problems — MRI reconstruction,
+              denoising, and dealiasing. Ships RecurrentVarNet, vSHARP, RIM, LPD, and VarNet
+              with pretrained models in the Model Zoo and configs for Calgary-Campinas, FastMRI, and CMRxRecon.
+            </p>
+            <div class="direct-stats">
+              <div class="direct-stat">
+                <span class="direct-stat-value" data-github-stars="NKI-AI/direct">303</span>
+                <span class="direct-stat-label">GitHub stars</span>
+              </div>
+              <div class="direct-stat">
+                <span class="direct-stat-value">JOSS</span>
+                <span class="direct-stat-label">2022 paper</span>
+              </div>
+              <div class="direct-stat">
+                <span class="direct-stat-value">Apache-2.0</span>
+                <span class="direct-stat-label">Open license</span>
+              </div>
+            </div>
+            <div class="direct-actions">
+              <a href="https://github.com/NKI-AI/direct" class="btn btn-direct-primary" target="_blank" rel="noopener">
+                View on GitHub
+              </a>
+              <a href="https://docs.aiforoncology.nl/direct/" class="btn btn-direct-secondary" target="_blank" rel="noopener">Documentation</a>
+              <a href="https://doi.org/10.21105/joss.04278" class="btn btn-direct-secondary" target="_blank" rel="noopener">JOSS Paper</a>
+            </div>
+            <p class="direct-challenges">
+              Winner · Multi-Coil MRI Challenge 2022 · Runner-up · CMRxRecon 2023 · 2nd &amp; 3rd · CMRxRecon 2024
+            </p>
+          </div>
+          <div class="direct-showcase-figure">
+            <img src="assets/images/research/direct-pipeline.png" alt="DIRECT reconstruction example: zero-filled input, compressed sensing, and RIM reconstruction" loading="lazy" width="1200" height="703">
+          </div>
+        </div>
+      </div>
+    </section>
+
     <section id="research">
       <div class="container">
         <div class="section-header">
-          <h2>Research Highlights</h2>
-          <p>Selected contributions in foundation models, inverse problems, and accelerated medical imaging.</p>
+          <h2>Selected Papers</h2>
+          <p>Peer-reviewed and preprint work on accelerated MRI, adaptive sampling, and inverse problems.</p>
         </div>
 
-        <ul class="highlight-list">
-          <li>
-            <span class="highlight-icon">D</span>
-            <div>
-              <strong><a href="https://github.com/NKI-AI/direct" target="_blank" rel="noopener">DIRECT</a> — Deep Image REConstruction Toolkit</strong>
+        <div class="paper-grid">
+          <article class="paper-card">
+            <div class="paper-card-figure">
+              <img src="assets/images/research/recurrentvarnet-teaser.png" alt="Recurrent Variational Network architecture and accelerated MRI reconstructions" loading="lazy" width="846" height="468">
+            </div>
+            <div class="paper-card-body">
+              <div class="paper-card-meta">
+                <time datetime="2022">2022</time>
+                <span class="news-tag">CVPR</span>
+              </div>
+              <h3>Recurrent Variational Network: A Deep Learning Inverse Problem Solver Applied to Accelerated MRI Reconstruction</h3>
               <p>
-                Lead developer of an open-source PyTorch pipeline for MRI reconstruction and imaging inverse problems
-                (<span data-github-stars="NKI-AI/direct">303</span> GitHub stars).
-                Ships RecurrentVarNet, vSHARP, RIM, LPD, and VarNet with pretrained weights in the
-                <a href="https://docs.aiforoncology.nl/direct/model_zoo.html" target="_blank" rel="noopener">Model Zoo</a>.
-                Published in JOSS (2022); challenge-winning baselines at Multi-Coil MRI 2022 and CMRxRecon 2023 &amp; 2024.
+                RecurrentVarNet unrolls variational inference into a compact recurrent architecture for fast, high-quality
+                MRI reconstruction from undersampled k-space. A core method in DIRECT and the basis for multiple
+                challenge-winning pipelines.
               </p>
-              <p class="highlight-links">
-                <a href="https://github.com/NKI-AI/direct" target="_blank" rel="noopener">GitHub</a>
-                <a href="https://docs.aiforoncology.nl/direct/" target="_blank" rel="noopener">Documentation</a>
-                <a href="https://doi.org/10.21105/joss.04278" target="_blank" rel="noopener">JOSS paper</a>
+              <div class="paper-card-links">
+                <a href="https://openaccess.thecvf.com/content/CVPR2022/html/Yiasemis_Recurrent_Variational_Network_A_Deep_Learning_Inverse_Problem_Solver_Applied_CVPR_2022_paper.html" target="_blank" rel="noopener">CVPR paper</a>
+                <a href="https://openaccess.thecvf.com/content/CVPR2022/papers/Yiasemis_Recurrent_Variational_Network_A_Deep_Learning_Inverse_Problem_Solver_Applied_CVPR_2022_paper.pdf" target="_blank" rel="noopener">PDF</a>
+                <a href="https://arxiv.org/abs/2111.09639" target="_blank" rel="noopener">arXiv</a>
+                <a href="https://github.com/NKI-AI/direct" target="_blank" rel="noopener">DIRECT</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="paper-card">
+            <div class="paper-card-figure">
+              <img src="assets/images/research/e2e-optimization-diagram.png" alt="End-to-end framework for adaptive k-space sampling, reconstruction, and registration in dynamic MRI" loading="lazy" width="1279" height="554">
+            </div>
+            <div class="paper-card-body">
+              <div class="paper-card-meta">
+                <time datetime="2024">2024–2026</time>
+                <span class="news-tag">Dynamic MRI</span>
+              </div>
+              <h3>End-to-End Optimization of Adaptive Sampling, Reconstruction, and Registration for Dynamic MRI</h3>
+              <p>
+                Jointly learns adaptive k-space sampling, image reconstruction, and deformable registration to improve
+                motion estimation in highly undersampled dynamic cardiac MRI — shifting optimization from image fidelity
+                alone toward task-aware motion estimation.
               </p>
+              <div class="paper-card-links">
+                <a href="https://arxiv.org/abs/2411.18249" target="_blank" rel="noopener">Preprint (sampling + recon + registration)</a>
+                <a href="https://arxiv.org/pdf/2411.18249" target="_blank" rel="noopener">PDF</a>
+                <a href="https://proceedings.mlr.press/v315/yiasemis26a.html" target="_blank" rel="noopener">MIDL paper (sampling + recon)</a>
+                <a href="https://echo.ismrm.org/p/ISMRM2026/368-01-011" target="_blank" rel="noopener">ISMRM 2026 abstract</a>
+              </div>
             </div>
-          </li>
-          <li>
-            <span class="highlight-icon">T</span>
-            <div>
-              <strong><a href="https://arxiv.org/abs/2512.00872" target="_blank" rel="noopener">TAP-CT</a> — 3D CT Foundation Models</strong>
-              <p>Task-agnostic pretraining of volumetric CT foundation models on 105k scans from NKI-AVL. State-of-the-art segmentation with frozen features and a linear head. First release from the fomo.fo lab.</p>
+          </article>
+
+          <article class="paper-card paper-card-compact">
+            <div class="paper-card-body">
+              <div class="paper-card-meta">
+                <time datetime="2025">2025</time>
+                <span class="news-tag">Journal</span>
+              </div>
+              <h3>vSHARP: Variable Splitting Half-quadratic ADMM for Inverse Problems</h3>
+              <p>
+                ADMM-based deep reconstruction algorithm for inverse problems, applied to cardiac and multi-contrast MRI.
+                Published in <em>Magnetic Resonance Imaging</em>; implemented in DIRECT.
+              </p>
+              <div class="paper-card-links">
+                <a href="https://doi.org/10.1016/j.mri.2024.110266" target="_blank" rel="noopener">Paper</a>
+                <a href="https://arxiv.org/abs/2309.09954" target="_blank" rel="noopener">arXiv</a>
+              </div>
             </div>
-          </li>
-          <li>
-            <span class="highlight-icon">v</span>
-            <div>
-              <strong>vSHARP — Variable Splitting Half-quadratic ADMM</strong>
-              <p>ADMM-based deep reconstruction algorithm for inverse problems, applied to cardiac and multi-contrast MRI. Published in Magnetic Resonance Imaging (2025).</p>
+          </article>
+
+          <article class="paper-card paper-card-compact">
+            <div class="paper-card-body">
+              <div class="paper-card-meta">
+                <time datetime="2025">2025</time>
+                <span class="news-tag">Foundation Models</span>
+              </div>
+              <h3>TAP-CT: 3D Task-Agnostic Pretraining of Computed Tomography Foundation Models</h3>
+              <p>
+                Task-agnostic pretraining of volumetric CT foundation models on 105k scans from NKI-AVL.
+                State-of-the-art segmentation with frozen features — first release from the fomo.fo lab.
+              </p>
+              <div class="paper-card-links">
+                <a href="https://proceedings.mlr.press/v315/veenboer26a.html" target="_blank" rel="noopener">MIDL paper</a>
+                <a href="https://arxiv.org/abs/2512.00872" target="_blank" rel="noopener">arXiv</a>
+              </div>
             </div>
-          </li>
-          <li>
-            <span class="highlight-icon">A</span>
-            <div>
-              <strong>Adaptive k-Space Sampling & Dynamic MRI</strong>
-              <p>End-to-end co-optimization of case-specific k-space sampling patterns and reconstruction for dynamic MRI, enabling higher acceleration without fixed undersampling schemes.</p>
-            </div>
-          </li>
-        </ul>
+          </article>
+        </div>
+
+        <p class="research-footer">
+          Full publication list on the <a href="publications.html">publications page</a>.
+        </p>
       </div>
     </section>
 
