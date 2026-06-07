@@ -46,10 +46,8 @@
             inverse problems, and scalable AI software — from accelerated MRI reconstruction to 3D CT representation learning.
           </p>
           <p>
-            I completed my PhD at the NKI and University of Amsterdam, developing deep learning methods for MRI reconstruction,
-            adaptive k-space sampling, and motion estimation. I am the lead developer of
-            <a href="https://github.com/NKI-AI/direct" target="_blank" rel="noopener">DIRECT</a>, an open-source toolkit for
-            medical image reconstruction used across international challenges, and contribute to foundation model research in the
+            I completed my PhD at the NKI and University of Amsterdam on deep learning for MRI reconstruction,
+            adaptive k-space sampling, and motion estimation. I contribute to foundation model research in the
             <a href="https://aiforoncology.nl/" target="_blank" rel="noopener">fomo.fo lab</a>.
           </p>
 
@@ -139,20 +137,66 @@
       </div>
     </section>
 
+    <section id="direct" class="direct-section">
+      <div class="container">
+        <div class="direct-showcase">
+          <div class="direct-showcase-content">
+            <span class="direct-label">Open Source · Lead Developer</span>
+            <h2 class="direct-title">DIRECT</h2>
+            <p class="direct-subtitle">Deep Image REConstruction Toolkit</p>
+            <p class="direct-desc">
+              End-to-end PyTorch framework for medical imaging inverse problems — MRI reconstruction,
+              denoising, and beyond. Built at the AI for Oncology Lab and used across international
+              benchmarks with minimal code changes between challenges.
+            </p>
+            <div class="direct-stats">
+              <div class="direct-stat">
+                <span class="direct-stat-value">297+</span>
+                <span class="direct-stat-label">GitHub stars</span>
+              </div>
+              <div class="direct-stat">
+                <span class="direct-stat-value">JOSS</span>
+                <span class="direct-stat-label">2022 publication</span>
+              </div>
+              <div class="direct-stat">
+                <span class="direct-stat-value">3×</span>
+                <span class="direct-stat-label">Challenge podium</span>
+              </div>
+            </div>
+            <div class="direct-actions">
+              <a href="https://github.com/NKI-AI/direct" class="btn btn-direct-primary" target="_blank" rel="noopener">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+                View on GitHub
+              </a>
+              <a href="https://docs.aiforoncology.nl/direct/" class="btn btn-direct-secondary" target="_blank" rel="noopener">Documentation</a>
+              <a href="https://doi.org/10.21105/joss.04278" class="btn btn-direct-secondary" target="_blank" rel="noopener">JOSS Paper</a>
+            </div>
+            <p class="direct-challenges">
+              Winner · Multi-Coil MRI Challenge 2022 &nbsp;·&nbsp;
+              Runner-up · CMRxRecon 2023 &nbsp;·&nbsp;
+              2nd & 3rd · CMRxRecon 2024
+            </p>
+          </div>
+          <div class="direct-showcase-code">
+            <pre><code><span class="code-comment"># Install & reconstruct with DIRECT</span>
+pip install direct
+
+<span class="code-comment"># Includes RecurrentVarNet, vSHARP, LPD, RIM...</span>
+<span class="code-keyword">from</span> direct <span class="code-keyword">import</span> ...
+
+<span class="code-comment"># github.com/NKI-AI/direct</span></code></pre>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <section id="research">
       <div class="container">
         <div class="section-header">
           <h2>Research Highlights</h2>
-          <p>Selected contributions spanning open-source tooling, challenge-winning methods, and foundation model research.</p>
+          <p>Selected contributions in foundation models, inverse problems, and accelerated medical imaging.</p>
         </div>
         <ul class="highlight-list">
-          <li>
-            <span class="highlight-icon">D</span>
-            <div>
-              <strong><a href="https://github.com/NKI-AI/direct" target="_blank" rel="noopener">DIRECT</a> — Deep Image REConstruction Toolkit</strong>
-              <p>Open-source PyTorch framework for medical imaging inverse problems with 297+ GitHub stars. Winner of the Multi-Coil MRI Reconstruction Challenge (2022), runner-up and podium finisher at CMRxRecon (2023, 2024). Published in JOSS.</p>
-            </div>
-          </li>
           <li>
             <span class="highlight-icon">R</span>
             <div>
@@ -185,23 +229,45 @@
       </div>
     </section>
 
-    <section id="education">
+    <section id="experience">
       <div class="container">
         <div class="section-header">
-          <h2>Education & Experience</h2>
+          <h2>Experience</h2>
         </div>
         <div class="timeline">
           <div class="timeline-item">
             <span class="period">2025 — Present</span>
             <h3>Postdoctoral Researcher in AI</h3>
             <p class="org">Netherlands Cancer Institute · AI for Oncology Lab · Amsterdam</p>
-            <p>Foundation models for oncology, AIFOFOMO framework development, supervision of 3 PhD researchers.</p>
+            <p>Foundation models for oncology, AIFOFOMO framework development, supervision of PhD researchers.</p>
           </div>
           <div class="timeline-item">
             <span class="period">2021 — 2025</span>
-            <h3>PhD in Artificial Intelligence & Medical Imaging</h3>
+            <h3>PhD Researcher in AI & Medical Imaging</h3>
             <p class="org">Netherlands Cancer Institute & University of Amsterdam</p>
-            <p>Deep learning for accelerated MRI acquisition, reconstruction, adaptive sampling, and real-time tumor tracking during MRI-guided radiotherapy.</p>
+            <p>Deep learning for accelerated MRI acquisition, reconstruction, adaptive sampling, and real-time tumor tracking. Lead developer of <a href="https://github.com/NKI-AI/direct" target="_blank" rel="noopener">DIRECT</a>.</p>
+          </div>
+          <div class="timeline-item">
+            <span class="period">2020</span>
+            <h3>Quantitative Research Intern</h3>
+            <p class="org">Tickmill Europe Ltd · Limassol, Cyprus</p>
+            <p>Deep learning and statistical models for financial time-series forecasting.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="education">
+      <div class="container">
+        <div class="section-header">
+          <h2>Education</h2>
+        </div>
+        <div class="timeline">
+          <div class="timeline-item">
+            <span class="period">2021 — 2025</span>
+            <h3>PhD in Artificial Intelligence & Medical Imaging</h3>
+            <p class="org">University of Amsterdam & Netherlands Cancer Institute</p>
+            <p>Thesis: <em>What We Do Sample, We Must Learn to Reconstruct</em></p>
           </div>
           <div class="timeline-item">
             <span class="period">2019 — 2020</span>
@@ -213,13 +279,12 @@
             <span class="period">2015 — 2019</span>
             <h3>BSc in Mathematics (Distinction, 9.46/10)</h3>
             <p class="org">University of Cyprus · Top graduating student, Faculty of Pure and Applied Sciences</p>
-            <p>Thesis: <em>Computational Approach of the Orr-Sommerfeld Equation with the Finite Elements Method</em> (Grade: 10/10)</p>
+            <p>Thesis: <em>Computational Approach of the Orr-Sommerfeld Equation with the Finite Elements Method</em> (10/10)</p>
           </div>
           <div class="timeline-item">
-            <span class="period">2020</span>
-            <h3>Quantitative Research Intern</h3>
-            <p class="org">Tickmill Europe Ltd · Limassol, Cyprus</p>
-            <p>Deep learning and statistical models for financial time-series forecasting (LSTMs, attention models, TCNs).</p>
+            <span class="period">2018</span>
+            <h3>Erasmus+ Exchange Semester</h3>
+            <p class="org">University of Patras, Greece</p>
           </div>
         </div>
       </div>
