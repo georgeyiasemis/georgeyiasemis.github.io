@@ -254,6 +254,22 @@ img {
   box-shadow: var(--shadow-sm);
 }
 
+.hero-content h1 .name-suffix,
+.tagline .name-suffix,
+.cv-header .name-suffix {
+  font-weight: 500;
+  color: var(--text-muted);
+}
+
+.hero-content h1 .name-suffix {
+  font-size: 0.72em;
+  letter-spacing: 0.01em;
+}
+
+.tagline .name-suffix {
+  font-size: 0.92em;
+}
+
 .hero-content .tagline {
   font-size: 1.2rem;
   color: var(--text-muted);
