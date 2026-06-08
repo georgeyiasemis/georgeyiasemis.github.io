@@ -577,10 +577,12 @@ section.section-alt,
 
 .card-thesis-cover {
   display: block;
-  margin: -0.15rem 0 1.1rem;
+  margin: 0 auto 1rem;
+  max-width: 148px;
   border-radius: var(--radius-sm);
   overflow: hidden;
   line-height: 0;
+  box-shadow: var(--shadow-sm);
 }
 
 .card-thesis-cover img {
@@ -597,6 +599,16 @@ section.section-alt,
 .card--thesis {
   display: flex;
   flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.card--thesis h3,
+.card--thesis .meta,
+.card--thesis p,
+.card--thesis a {
+  align-self: stretch;
+  text-align: left;
 }
 
 .news-card:hover .news-card-image img {
