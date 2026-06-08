@@ -221,6 +221,17 @@ const publications = [
     ]
   },
   {
+    year: 2025,
+    title: "FastSlide: High-performance whole slide image reader",
+    authors: "George Yiasemis, Rolf Harkes, Jonas Teuwen",
+    venue: "Open-source software · Apache 2.0",
+    type: "software",
+    links: [
+      { label: "GitHub", url: "https://github.com/NKI-AI/fastslide" },
+      { label: "Docs", url: "https://docs.aifo.dev/fastslide/" }
+    ]
+  },
+  {
     year: 2022,
     title: "DIRECT: Deep Image REConstruction Toolkit",
     authors: "George Yiasemis, Nikita Moriakov, Dimitrios Karkalousos, Matthan Caan, Jonas Teuwen",

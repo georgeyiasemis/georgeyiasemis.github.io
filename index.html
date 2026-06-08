@@ -138,7 +138,7 @@
               <li>Radiology &amp; surgery — acquisition, analysis, and decision support</li>
               <li>Pathology, biology, and proteomics</li>
               <li>Adaptive MRI sampling, dynamic imaging, and motion estimation</li>
-              <li>Open AI software (DIRECT, AIFOFOMO)</li>
+              <li>Open AI software (DIRECT, FastSlide, AIFOFOMO)</li>
             </ul>
           </div>
           <div class="card">
@@ -205,6 +205,36 @@
               <div class="news-card-links">
                 <a href="https://echo.ismrm.org/p/ISMRM2026/368-01-011" target="_blank" rel="noopener">ISMRM abstract →</a>
                 <a href="https://arxiv.org/abs/2411.18249" target="_blank" rel="noopener">Related preprint →</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="news-card news-card--split reveal">
+            <a href="https://github.com/NKI-AI/fastslide" class="news-card-image" target="_blank" rel="noopener" aria-label="View FastSlide on GitHub">
+              <img src="assets/images/news-fastslide.png" alt="FastSlide — high-performance whole slide image reader for digital pathology" loading="lazy" width="1200" height="600">
+            </a>
+            <div class="news-card-body">
+              <div class="news-card-meta">
+                <time datetime="2025-11-06">6 November 2025</time>
+                <span class="news-tag">Open Source</span>
+              </div>
+              <h3>FastSlide open source released</h3>
+              <p>
+                Together with colleagues at NKI, I released
+                <a href="https://github.com/NKI-AI/fastslide" target="_blank" rel="noopener">FastSlide</a> —
+                a C++20 whole-slide image reader with native Python bindings for digital pathology and computational
+                imaging. We built it because no existing Python library handled both multiplex and histopathology
+                formats efficiently for deep learning workflows where fast random access matters more than pre-tiling.
+              </p>
+              <p>
+                FastSlide reads Vectra multiplex QPTIFF, SVS, MRXS, OME-TIFF, OME-Zarr, Philips iSyntax, Zeiss CZI,
+                Ventana, Olympus VSI, and more — with native support for multi-channel fluorescence, Z-stacks, and
+                T-series. Version 0.7.0 added Ventana and Olympus VSI support plus full focal-plane and time-point
+                navigation. Thread-safe and PyTorch DataLoader-ready, released under Apache 2.0.
+              </p>
+              <div class="news-card-links">
+                <a href="https://github.com/NKI-AI/fastslide" target="_blank" rel="noopener">GitHub →</a>
+                <a href="https://docs.aifo.dev/fastslide/" target="_blank" rel="noopener">Documentation →</a>
               </div>
             </div>
           </article>
