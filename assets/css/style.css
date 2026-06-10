@@ -1207,8 +1207,60 @@ section.section-alt,
   max-width: 800px;
 }
 
-.cv-entry {
+.cv-timeline {
+  position: relative;
+  margin: 0;
+  padding: 0.15rem 0 0.15rem 1.75rem;
+  border-left: 2px solid rgba(26, 122, 148, 0.22);
+}
+
+.cv-timeline-item {
+  position: relative;
   margin-bottom: 1.75rem;
+}
+
+.cv-timeline-item:last-child {
+  margin-bottom: 0;
+}
+
+.cv-timeline-item::before {
+  content: "";
+  position: absolute;
+  left: calc(-1.75rem - 6px);
+  top: 0.45rem;
+  width: 10px;
+  height: 10px;
+  background: var(--accent-bright);
+  border-radius: 50%;
+  border: 2px solid var(--bg);
+  box-shadow: 0 0 0 1px rgba(26, 122, 148, 0.2);
+}
+
+.cv-timeline--compact .cv-timeline-item {
+  display: grid;
+  grid-template-columns: 3.25rem 1fr;
+  gap: 0.75rem 1.25rem;
+  align-items: baseline;
+  margin-bottom: 1.1rem;
+}
+
+.cv-timeline--compact .cv-timeline-item::before {
+  top: 0.35rem;
+}
+
+.cv-timeline-year {
+  font-size: 0.88rem;
+  font-weight: 700;
+  color: var(--accent);
+  font-variant-numeric: tabular-nums;
+}
+
+.cv-timeline--compact .cv-timeline-item p {
+  margin: 0;
+}
+
+.cv-entry {
+  margin-bottom: 0;
 }
 
 .cv-entry-header {
