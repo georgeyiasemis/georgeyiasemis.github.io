@@ -592,6 +592,28 @@ section.section-alt,
   box-shadow: var(--shadow-sm);
 }
 
+.news-card-image--posters {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.75rem;
+  padding: 1rem;
+}
+
+.news-card-image--posters a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 0;
+}
+
+.news-card-image--posters img {
+  width: auto;
+  max-width: 100%;
+  max-height: min(520px, 62vh);
+  border-radius: var(--radius-sm);
+  box-shadow: var(--shadow-sm);
+}
+
 .card-thesis-cover {
   display: block;
   margin: 1rem auto 0;
@@ -1621,6 +1643,10 @@ section.section-alt,
 
   .news-card-image img {
     max-height: min(280px, 45vh);
+  }
+
+  .news-card-image--posters {
+    grid-template-columns: 1fr;
   }
 
   .news-card-body {
