@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="News and highlights from George Yiasemis — conferences, posters, milestones, and open-source releases.">
+  <title>News | George Yiasemis</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="index.html" class="logo">George Yiasemis</a>
+      <button class="nav-toggle" aria-label="Toggle navigation">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <path d="M3 12h18M3 6h18M3 18h18"/>
+        </svg>
+      </button>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="news.html">News</a></li>
+        <li><a href="publications.html">Publications</a></li>
+        <li><a href="cv.html">CV</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero page-hero">
+      <div class="container">
+        <span class="section-eyebrow">Updates</span>
+        <h1>News & Highlights</h1>
+        <p class="affiliation">
+          Conferences, awards, milestones, and open-source updates.
+        </p>
+      </div>
+    </section>
+
+    <section class="section-alt section-tight">
+      <div class="container">
+        <div class="news-grid reveal-group">
+          <article class="news-card news-card--split reveal">
+            <a href="https://arxiv.org/abs/2607.19137" class="news-card-image news-card-image--portrait" target="_blank" rel="noopener" aria-label="Read MIRAGE preprint on arXiv">
+              <img src="assets/images/news-mirage-preprint.png" alt="MIRAGE preprint first page: Multi-scale Lesion-Informed Representation with Auxiliary Guidance for MRI Contrast Enhancement" loading="lazy" width="927" height="1200">
+            </a>
+            <div class="news-card-body">
+              <div class="news-card-meta">
+                <time datetime="2026-07-21">21 July 2026</time>
+                <span class="news-tag">Preprint</span>
+              </div>
+              <h3>New preprint: MIRAGE for MRI contrast enhancement</h3>
+              <p>
+                Our new preprint
+                <em>MIRAGE: Multi-scale Lesion-Informed Representation with Auxiliary Guidance for MRI Contrast Enhancement</em>
+                is now on arXiv
+                (<a href="https://arxiv.org/abs/2607.19137" target="_blank" rel="noopener">arXiv:2607.19137</a>).
+              </p>
+              <p>
+                With Andrea Borghesi, Xin Wang, and Jonas Teuwen, we introduce a residual 2D U-Net that combines global
+                reconstruction and perceptual losses with lesion-aware supervision for inferring contrast enhancement
+                from pre-contrast breast MRI — improving lesion localization over pix2pix, conditional diffusion, and
+                latent bridge-matching baselines on the multi-centre MAMA-SYNTH dataset.
+              </p>
+              <div class="news-card-links">
+                <a href="https://arxiv.org/abs/2607.19137" target="_blank" rel="noopener">arXiv abstract</a>
+                <a href="https://arxiv.org/pdf/2607.19137" target="_blank" rel="noopener">PDF</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="news-card news-card--split reveal">
+            <div class="news-card-image news-card-image--posters">
+              <a href="assets/images/news-midl2026-poster-e2e-ads-recon.png" target="_blank" rel="noopener" aria-label="View E2E-ADS-Recon MIDL 2026 poster (full size)">
+                <img src="assets/images/news-midl2026-poster-e2e-ads-recon.png" alt="MIDL 2026 poster: End-to-End Co-Optimization of Adaptive k-Space Sampling and Reconstruction for Dynamic MRI" loading="lazy" width="900" height="1200">
+              </a>
+              <a href="assets/images/news-midl2026-poster-conditional.png" target="_blank" rel="noopener" aria-label="View Conditional Learned Reconstruction MIDL 2026 poster (full size)">
+                <img src="assets/images/news-midl2026-poster-conditional.png" alt="MIDL 2026 poster: Conditional Learned Reconstruction for Medical Imaging" loading="lazy" width="900" height="1200">
+              </a>
+            </div>
+            <div class="news-card-body">
+              <div class="news-card-meta">
+                <time datetime="2026-07-08">8–10 July 2026</time>
+                <span class="news-tag">Conference</span>
+              </div>
+              <h3>MIDL 2026 in Taipei — two poster presentations</h3>
+              <p>
+                I am attending the 9th International Conference on Medical Imaging with Deep Learning
+                (<a href="https://2026.midl.io/" target="_blank" rel="noopener">MIDL 2026</a>) in Taipei, Taiwan,
+                8–10 July at the Chientan Youth Activity Center — the first MIDL edition held in Asia.
+              </p>
+              <p>
+                I am presenting two works as posters:
+                <em>End-to-End Co-Optimization of Adaptive k-Space Sampling and Reconstruction for Dynamic MRI</em>
+                and
+                <em>Conditional Learned Reconstruction for Medical Imaging</em>
+                (with Nikita Moriakov, Jan-Jakob Sonke, and Jonas Teuwen).
+              </p>
+              <div class="news-card-links">
+                <a href="https://2026.midl.io/" target="_blank" rel="noopener">MIDL 2026</a>
+                <a href="https://proceedings.mlr.press/v315/yiasemis26a.html" target="_blank" rel="noopener">E2E-ADS-Recon paper</a>
+                <a href="https://proceedings.mlr.press/v315/moriakov26a.html" target="_blank" rel="noopener">Conditional recon paper</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="news-card news-card--split reveal">
+            <a href="https://aiforoncology.nl/news/2026-06-12/the-fomofo-lab-won-the-cvpr-challenge-on-ct-foundation-models/" class="news-card-image" target="_blank" rel="noopener" aria-label="Read CVPR CT foundation models challenge news">
+              <img src="assets/images/news-cvpr-ct-foundation-models.png" alt="CVPR 2026 CT Foundation Model challenge leaderboard: fomofo team ranked first on Task 1 All-data Track" loading="lazy" width="1024" height="423">
+            </a>
+            <div class="news-card-body">
+              <div class="news-card-meta">
+                <time datetime="2026-06-12">12 June 2026</time>
+                <span class="news-tag">CVPR Challenge</span>
+              </div>
+              <h3>fomo.fo team wins CVPR CT foundation models challenge</h3>
+              <p>
+                Team <strong>fomofo</strong> from the
+                <a href="https://fomo.fo/" target="_blank" rel="noopener">Foundation Models for Oncology Lab</a>
+                placed first on <strong>Task 1 (All-data Track)</strong> of the
+                <a href="https://www.codabench.org/competitions/12650/" target="_blank" rel="noopener">CVPR 2026 Challenge on Foundation Models for General CT Image Diagnosis</a>,
+                evaluating frozen pretrained 3D CT representations with linear probing across chest and abdomen.
+              </p>
+              <p>
+                Our submission using <a href="https://proceedings.mlr.press/v315/veenboer26a.html" target="_blank" rel="noopener">TAP-CT</a>
+                achieved the top balanced accuracy (0.654) and AUROC (0.714) on the public leaderboard — part of the
+                foundation model work I contribute to through AIFOFOMO at NKI.
+              </p>
+              <div class="news-card-links">
+                <a href="https://aiforoncology.nl/news/2026-06-12/the-fomofo-lab-won-the-cvpr-challenge-on-ct-foundation-models/" target="_blank" rel="noopener">Lab news</a>
+                <a href="https://huggingface.co/fomofo/tap-ct-b-2-5d" target="_blank" rel="noopener">TAP-CT on Hugging Face</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="news-card news-card--split reveal">
+            <a href="assets/images/news-ismrm2026-poster.png" class="news-card-image" target="_blank" rel="noopener" aria-label="View ISMRM 2026 poster (full size)">
+              <img src="assets/images/news-ismrm2026-poster.png" alt="ISMRM 2026 digital poster: Joint Optimization of Acquisition, Reconstruction, and Registration for Dynamic Cardiac MRI" loading="lazy" width="1024" height="514">
+            </a>
+            <div class="news-card-body">
+              <div class="news-card-meta">
+                <time datetime="2026-05">May 2026</time>
+                <span class="news-tag">Conference</span>
+              </div>
+              <h3>Digital poster at ISMRM 2026, Cape Town</h3>
+              <p>
+                Our group is at ISMRM 2026 in Cape Town, where I present the digital poster
+                <em>Joint Optimization of Acquisition, Reconstruction, and Registration for Maximizing Motion Estimation in Dynamic Cardiac MRI</em>,
+                together with Dr Jonas Teuwen and Dr Jan-Jakob Sonke.
+              </p>
+              <p>
+                The study introduces an end-to-end framework that jointly optimizes adaptive k-space sampling,
+                image reconstruction, and deformable registration to improve motion estimation in highly undersampled
+                dynamic cardiac MRI — shifting the focus from image fidelity alone toward motion estimation accuracy.
+              </p>
+              <p class="news-card-note">Registration, Atlases, and Motion session · Abstract via ISMRM portal (membership required).</p>
+              <div class="news-card-links">
+                <a href="https://echo.ismrm.org/p/ISMRM2026/368-01-011" target="_blank" rel="noopener">ISMRM abstract</a>
+                <a href="https://arxiv.org/abs/2411.18249" target="_blank" rel="noopener">Related preprint</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="news-card news-card--split reveal">
+            <a href="https://aiforoncology.nl/news/2026-04-01/george-yiasemis-obtained-his-phd/" class="news-card-image news-card-image--photo" target="_blank" rel="noopener" aria-label="Read PhD news on AI for Oncology Lab">
+              <img src="assets/images/news-phd-defense.jpg" alt="George Yiasemis at his PhD defense, April 2026" loading="lazy" width="800" height="400">
+            </a>
+            <div class="news-card-body">
+              <div class="news-card-meta">
+                <time datetime="2026-04-01">1 April 2026</time>
+                <span class="news-tag">Milestone</span>
+              </div>
+              <h3>PhD completed at UvA & NKI</h3>
+              <p>
+                I obtained my PhD from the Faculty of Medicine at the University of Amsterdam on 1 April 2026,
+                becoming the first doctoral graduate from the AI for Oncology Lab. My thesis,
+                <em>What We Do Sample, We Must Learn to Reconstruct: From Missing k-Space Data to Meaningful Images — Deep Learning in MRI Reconstruction and Beyond</em>,
+                explored deep learning for accelerated MRI reconstruction, adaptive sampling, self-supervised learning,
+                cross-domain generalization, and clinical validation.
+              </p>
+              <p>
+                Supervised by Prof. Dr. Ir. J.J. Sonke, Prof. Dr. Ir. C.I. Sanchez Gutierrez, and Dr. Ir. J.J.B. Teuwen.
+                I continue as a postdoctoral researcher at NKI, working on foundation models and AI for oncology.
+              </p>
+              <div class="news-card-links">
+                <a href="https://aiforoncology.nl/news/2026-04-01/george-yiasemis-obtained-his-phd/" target="_blank" rel="noopener">Lab news</a>
+                <a href="https://dare.uva.nl/id/321d26e1-6adc-4493-a6e3-70985406b41a" target="_blank" rel="noopener">Thesis on UvA DARE</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="news-card news-card--split reveal">
+            <a href="https://github.com/NKI-AI/fastslide" class="news-card-image" target="_blank" rel="noopener" aria-label="View FastSlide on GitHub">
+              <img src="assets/images/news-fastslide.png" alt="FastSlide - high-performance whole slide image reader for digital pathology" loading="lazy" width="1200" height="600">
+            </a>
+            <div class="news-card-body">
+              <div class="news-card-meta">
+                <time datetime="2025-11-06">6 November 2025</time>
+                <span class="news-tag">Open Source</span>
+              </div>
+              <h3>FastSlide open source released</h3>
+              <p>
+                Together with colleagues at NKI, I released
+                <a href="https://github.com/NKI-AI/fastslide" target="_blank" rel="noopener">FastSlide</a> -
+                a C++20 whole-slide image reader with native Python bindings for digital pathology and computational
+                imaging. We built it because no existing Python library handled both multiplex and histopathology
+                formats efficiently for deep learning workflows where fast random access matters more than pre-tiling.
+              </p>
+              <p>
+                FastSlide reads Vectra multiplex QPTIFF, SVS, MRXS, OME-TIFF, OME-Zarr, Philips iSyntax, Zeiss CZI,
+                Ventana, Olympus VSI, and more - with native support for multi-channel fluorescence, Z-stacks, and
+                T-series. Version 0.7.0 added Ventana and Olympus VSI support plus full focal-plane and time-point
+                navigation. Thread-safe and PyTorch DataLoader-ready, released under Apache 2.0.
+              </p>
+              <div class="news-card-links">
+                <a href="https://github.com/NKI-AI/fastslide" target="_blank" rel="noopener">GitHub</a>
+                <a href="https://docs.aifo.dev/fastslide/" target="_blank" rel="noopener">Documentation</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 George Yiasemis · Amsterdam, Netherlands</p>
+      <ul class="footer-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="publications.html">Publications</a></li>
+        <li><a href="cv.html">CV</a></li>
+        <li><a href="https://scholar.google.com/citations?user=GLGupPoAAAAJ&hl=en" target="_blank" rel="noopener">Scholar</a></li>
+        <li><a href="https://github.com/georgeyiasemis" target="_blank" rel="noopener">GitHub</a></li>
+        <li><a href="https://x.com/george_yiasemis" target="_blank" rel="noopener">X</a></li>
+        <li><a href="https://www.linkedin.com/in/george-yiasemis-48411716b/" target="_blank" rel="noopener">LinkedIn</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

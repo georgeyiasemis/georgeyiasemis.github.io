@@ -12,6 +12,17 @@ const publications = [
   },
   {
     year: 2026,
+    title: "MIRAGE: Multi-scale Lesion-Informed Representation with Auxiliary Guidance for MRI Contrast Enhancement",
+    authors: "Andrea Borghesi, Xin Wang, Jonas Teuwen, George Yiasemis",
+    venue: "arXiv preprint arXiv:2607.19137",
+    type: "preprint",
+    links: [
+      { label: "Paper", url: "https://arxiv.org/abs/2607.19137" },
+      { label: "PDF", url: "https://arxiv.org/pdf/2607.19137" }
+    ]
+  },
+  {
+    year: 2026,
     title: "End-to-End Co-Optimization of Adaptive k-space Sampling and Reconstruction for Dynamic MRI",
     authors: "George Yiasemis, Jan-Jakob Sonke, Jonas Teuwen",
     venue: "Medical Imaging with Deep Learning (MIDL), PMLR 315:1285–1324",

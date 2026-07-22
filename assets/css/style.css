@@ -423,6 +423,10 @@ section.section-alt,
   color: var(--text-faint);
 }
 
+.section-cta {
+  margin-top: 1.75rem;
+}
+
 .card-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
