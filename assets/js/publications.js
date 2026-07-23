@@ -23,6 +23,18 @@ const publications = [
   },
   {
     year: 2026,
+    title: "From Patches to Global Representations: Context Window, Pooling, and VLA Distillation for CT",
+    authors: "Tim Veenboer, Răzvan-Andrei Matișan, George Yiasemis, Jonas Teuwen, Kevin B.W. Groot Lipman",
+    venue: "CVPR 2026: Foundation Models for General CT Image Diagnosis",
+    type: "challenge",
+    links: [
+      { label: "Paper", url: "https://openreview.net/forum?id=BTS2oPRvTx" },
+      { label: "PDF", url: "https://openreview.net/pdf?id=BTS2oPRvTx" },
+      { label: "Scholar", url: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=GLGupPoAAAAJ&citation_for_view=GLGupPoAAAAJ:RHpTSmoSYBkC" }
+    ]
+  },
+  {
+    year: 2026,
     title: "End-to-End Co-Optimization of Adaptive k-space Sampling and Reconstruction for Dynamic MRI",
     authors: "George Yiasemis, Jan-Jakob Sonke, Jonas Teuwen",
     venue: "Medical Imaging with Deep Learning (MIDL), PMLR 315:1285–1324",
