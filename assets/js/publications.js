@@ -29,8 +29,7 @@ const publications = [
     type: "challenge",
     links: [
       { label: "Paper", url: "https://openreview.net/forum?id=BTS2oPRvTx" },
-      { label: "PDF", url: "https://openreview.net/pdf?id=BTS2oPRvTx" },
-      { label: "Scholar", url: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=GLGupPoAAAAJ&citation_for_view=GLGupPoAAAAJ:RHpTSmoSYBkC" }
+      { label: "PDF", url: "https://openreview.net/pdf?id=BTS2oPRvTx" }
     ]
   },
   {
