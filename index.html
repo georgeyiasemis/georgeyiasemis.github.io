@@ -178,6 +178,31 @@
 
         <div class="news-grid reveal-group">
           <article class="news-card news-card--split reveal">
+            <a href="https://github.com/NKI-AI/direct/releases/tag/v2.2.0" class="news-card-image" target="_blank" rel="noopener" aria-label="View DIRECT v2.2.0 release on GitHub">
+              <img src="assets/images/news-direct-v2.2.0.png" alt="DIRECT reconstruction example illustrating the Deep Image REConstruction Toolkit" loading="lazy" width="1200" height="703">
+            </a>
+            <div class="news-card-body">
+              <div class="news-card-meta">
+                <time datetime="2026-08-21">21 August 2026</time>
+                <span class="news-tag">Open Source</span>
+              </div>
+              <h3>DIRECT v2.2.0 released — <code>pip install direct-recon</code></h3>
+              <p>
+                I released
+                <a href="https://github.com/NKI-AI/direct/releases/tag/v2.2.0" target="_blank" rel="noopener">DIRECT v2.2.0</a>
+                with adaptive k-space sampling, optional motion registration, and MIDL 2026 paper configs.
+                Install from PyPI as <code>direct-recon</code> (import remains <code>direct</code>):
+              </p>
+              <p><code>pip install direct-recon</code></p>
+              <div class="news-card-links">
+                <a href="https://github.com/NKI-AI/direct/releases/tag/v2.2.0" target="_blank" rel="noopener">Release notes →</a>
+                <a href="https://pypi.org/project/direct-recon/" target="_blank" rel="noopener">PyPI →</a>
+                <a href="https://docs.aiforoncology.nl/direct/" target="_blank" rel="noopener">Docs →</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="news-card news-card--split reveal">
             <a href="https://arxiv.org/abs/2607.19137" class="news-card-image news-card-image--portrait" target="_blank" rel="noopener" aria-label="Read MIRAGE preprint on arXiv">
               <img src="assets/images/news-mirage-preprint.png" alt="MIRAGE preprint first page: Multi-scale Lesion-Informed Representation with Auxiliary Guidance for MRI Contrast Enhancement" loading="lazy" width="927" height="1200">
             </a>
@@ -240,35 +265,6 @@
             </div>
           </article>
 
-          <article class="news-card news-card--split reveal">
-            <a href="https://aiforoncology.nl/news/2026-06-12/the-fomofo-lab-won-the-cvpr-challenge-on-ct-foundation-models/" class="news-card-image" target="_blank" rel="noopener" aria-label="Read CVPR CT foundation models challenge news">
-              <img src="assets/images/news-cvpr-ct-foundation-models.png" alt="CVPR 2026 CT Foundation Model challenge leaderboard: fomofo team ranked first on Task 1 All-data Track" loading="lazy" width="1024" height="423">
-            </a>
-            <div class="news-card-body">
-              <div class="news-card-meta">
-                <time datetime="2026-06-12">12 June 2026</time>
-                <span class="news-tag">CVPR Challenge</span>
-              </div>
-              <h3>fomo.fo team wins CVPR CT foundation models challenge</h3>
-              <p>
-                Team <strong>fomofo</strong> from the
-                <a href="https://fomo.fo/" target="_blank" rel="noopener">Foundation Models for Oncology Lab</a>
-                placed first on <strong>Task 1 (All-data Track)</strong> of the
-                <a href="https://www.codabench.org/competitions/12650/" target="_blank" rel="noopener">CVPR 2026 Challenge on Foundation Models for General CT Image Diagnosis</a>,
-                evaluating frozen pretrained 3D CT representations with linear probing across chest and abdomen.
-              </p>
-              <p>
-                Our submission using <a href="https://proceedings.mlr.press/v315/veenboer26a.html" target="_blank" rel="noopener">TAP-CT</a>
-                achieved the top balanced accuracy (0.654) and AUROC (0.714) on the public leaderboard — part of the
-                foundation model work I contribute to through AIFOFOMO at NKI.
-              </p>
-              <div class="news-card-links">
-                <a href="https://aiforoncology.nl/news/2026-06-12/the-fomofo-lab-won-the-cvpr-challenge-on-ct-foundation-models/" target="_blank" rel="noopener">Lab news →</a>
-                <a href="https://huggingface.co/fomofo/tap-ct-b-2-5d" target="_blank" rel="noopener">TAP-CT on Hugging Face →</a>
-              </div>
-            </div>
-          </article>
-
         </div>
         <div class="section-cta">
           <a href="news.html" class="btn">View all news</a>
@@ -292,6 +288,7 @@
               Open-source PyTorch pipeline for deep learning-based medical image reconstruction — MRI reconstruction,
               denoising, and dealiasing. Ships RecurrentVarNet, vSHARP, RIM, LPD, and VarNet with pretrained models
               in the Model Zoo and configs for Calgary-Campinas, FastMRI, and CMRxRecon.
+              Install with <code>pip install direct-recon</code>.
             </p>
             <div class="direct-stats">
               <div class="direct-stat">
