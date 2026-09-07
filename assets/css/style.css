@@ -1242,13 +1242,18 @@ section.section-alt,
 
 .pub-cite-note {
   margin: 0 0 1.5rem;
-  font-size: 0.9rem;
-  color: var(--text-faint);
+  padding: 0.85rem 1.1rem;
+  font-size: 0.92rem;
+  line-height: 1.55;
+  color: var(--text-muted);
+  background: var(--cite-soft);
+  border: 1px solid rgba(63, 111, 92, 0.18);
+  border-radius: var(--radius-sm);
 }
 
 .pub-cite-note a {
-  color: var(--cite-light);
-  font-weight: 500;
+  color: var(--cite);
+  font-weight: 600;
 }
 
 .pub-year-heading {
