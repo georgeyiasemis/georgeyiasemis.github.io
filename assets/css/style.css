@@ -15,6 +15,9 @@
   --accent-glow: rgba(26, 122, 148, 0.12);
   --gold: #b8893a;
   --gold-soft: rgba(184, 137, 58, 0.12);
+  --cite: #3f6f5c;
+  --cite-light: #4f8a72;
+  --cite-soft: rgba(63, 111, 92, 0.12);
   --direct-bg: #0a2533;
   --direct-mid: #123347;
   --border: rgba(18, 24, 32, 0.08);
@@ -1202,6 +1205,50 @@ section.section-alt,
   color: white;
   text-decoration: none;
   transform: translateY(-1px);
+}
+
+.pub-cite {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.35rem 0.85rem;
+  background: var(--cite-soft);
+  color: var(--cite);
+  border: 1px solid rgba(63, 111, 92, 0.22);
+  border-radius: 999px;
+  font-size: 0.82rem;
+  font-weight: 700;
+  text-decoration: none;
+  box-shadow: var(--shadow-sm);
+  transition: all 0.2s var(--ease-out);
+}
+
+.pub-cite:hover {
+  background: var(--cite);
+  border-color: var(--cite);
+  color: white;
+  text-decoration: none;
+  transform: translateY(-1px);
+}
+
+.pub-cite[hidden],
+.pub-cite.is-empty {
+  display: none;
+}
+
+.pub-cite-count {
+  font-variant-numeric: tabular-nums;
+}
+
+.pub-cite-note {
+  margin: 0 0 1.5rem;
+  font-size: 0.9rem;
+  color: var(--text-faint);
+}
+
+.pub-cite-note a {
+  color: var(--cite-light);
+  font-weight: 500;
 }
 
 .pub-year-heading {

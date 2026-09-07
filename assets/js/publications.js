@@ -304,7 +304,109 @@ function highlightAuthor(authors) {
   return authors.replace(/George Yiasemis/g, '<span class="me">George Yiasemis</span>');
 }
 
-function renderPublications(filter = "all") {
+const SEMANTIC_SCHOLAR_AUTHOR_ID = "2123449422";
+const CITATION_CACHE_KEY = "s2-citations-v1";
+const CITATION_CACHE_MS = 1000 * 60 * 60 * 12; // 12 hours
+
+function normalizeTitle(title) {
+  return (title || "")
+    .toLowerCase()
+    .replace(/\$[^$]*\$/g, " ")
+    .replace(/[^a-z0-9]+/g, " ")
+    .replace(/\s+/g, " ")
+    .trim();
+}
+
+function extractArxivId(text) {
+  if (!text) return null;
+  const match = String(text).match(/(?:arxiv\.org\/(?:abs|pdf)\/|arxiv(?:\.org)?[:\s]+|arXiv[:\s]+)(\d{4}\.\d{4,5})(?:v\d+)?/i)
+    || String(text).match(/\b(\d{4}\.\d{4,5})\b/);
+  return match ? match[1] : null;
+}
+
+function extractDoi(text) {
+  if (!text) return null;
+  const match = String(text).match(/10\.\d{4,9}\/[-._;()/:A-Z0-9]+/i);
+  return match ? match[0].replace(/[.,;)]+$/, "").toLowerCase() : null;
+}
+
+function publicationIds(pub) {
+  const blob = [pub.venue, ...(pub.links || []).map(l => l.url)].join(" ");
+  return {
+    arxiv: extractArxivId(blob),
+    doi: extractDoi(blob),
+    titleKey: normalizeTitle(pub.title)
+  };
+}
+
+function buildCitationIndex(papers) {
+  const byArxiv = new Map();
+  const byDoi = new Map();
+  const byTitle = new Map();
+
+  papers.forEach(paper => {
+    const ids = paper.externalIds || {};
+    const entry = {
+      count: paper.citationCount || 0,
+      url: paper.url || (paper.paperId ? `https://www.semanticscholar.org/paper/${paper.paperId}` : null),
+      title: paper.title
+    };
+    if (ids.ArXiv) byArxiv.set(String(ids.ArXiv).replace(/v\d+$/, ""), entry);
+    if (ids.DOI) byDoi.set(String(ids.DOI).toLowerCase(), entry);
+    const key = normalizeTitle(paper.title);
+    if (key) byTitle.set(key, entry);
+  });
+
+  return { byArxiv, byDoi, byTitle };
+}
+
+function lookupCitation(index, pub) {
+  if (!index) return null;
+  const ids = publicationIds(pub);
+  if (ids.arxiv && index.byArxiv.has(ids.arxiv)) return index.byArxiv.get(ids.arxiv);
+  if (ids.doi && index.byDoi.has(ids.doi)) return index.byDoi.get(ids.doi);
+  if (ids.titleKey && index.byTitle.has(ids.titleKey)) return index.byTitle.get(ids.titleKey);
+
+  // Soft title match for minor punctuation / subtitle differences
+  for (const [key, entry] of index.byTitle.entries()) {
+    if (key.includes(ids.titleKey) || ids.titleKey.includes(key)) {
+      if (Math.min(key.length, ids.titleKey.length) >= 24) return entry;
+    }
+  }
+  return null;
+}
+
+async function fetchCitationIndex() {
+  try {
+    const cached = JSON.parse(sessionStorage.getItem(CITATION_CACHE_KEY) || "null");
+    if (cached && Date.now() - cached.fetchedAt < CITATION_CACHE_MS && Array.isArray(cached.papers)) {
+      return buildCitationIndex(cached.papers);
+    }
+  } catch (_) { /* ignore bad cache */ }
+
+  const url = `https://api.semanticscholar.org/graph/v1/author/${SEMANTIC_SCHOLAR_AUTHOR_ID}/papers?fields=title,year,citationCount,externalIds,url,paperId&limit=100`;
+  const res = await fetch(url);
+  if (!res.ok) throw new Error(`Semantic Scholar ${res.status}`);
+  const data = await res.json();
+  const papers = data.data || [];
+
+  try {
+    sessionStorage.setItem(CITATION_CACHE_KEY, JSON.stringify({ fetchedAt: Date.now(), papers }));
+  } catch (_) { /* private mode */ }
+
+  return buildCitationIndex(papers);
+}
+
+function renderCiteBadge(pub, citation) {
+  if (!citation || !citation.count) {
+    return `<span class="pub-cite is-empty" data-cite-slot hidden></span>`;
+  }
+  const href = citation.url || "#";
+  const noun = citation.count === 1 ? "citation" : "citations";
+  return `<a class="pub-cite" data-cite-slot href="${href}" target="_blank" rel="noopener" title="Citation count from Semantic Scholar"><span class="pub-cite-count">${citation.count}</span> ${noun}</a>`;
+}
+
+function renderPublications(filter = "all", citationIndex = null) {
   const container = document.getElementById("publications-container");
   if (!container) return;
 
@@ -324,6 +426,7 @@ function renderPublications(filter = "all") {
   years.forEach(year => {
     html += `<h2 class="pub-year-heading">${year}</h2><ul class="pub-list">`;
     byYear[year].forEach(pub => {
+      const citation = lookupCitation(citationIndex, pub);
       const linksHtml = pub.links.map(l =>
         `<a class="pub-link" href="${l.url}" target="_blank" rel="noopener">${l.label}</a>`
       ).join("");
@@ -332,7 +435,7 @@ function renderPublications(filter = "all") {
           <p class="pub-title">${pub.title}</p>
           <p class="pub-authors">${highlightAuthor(pub.authors)}</p>
           <p class="pub-venue">${pub.venue}</p>
-          <div class="pub-links">${linksHtml}</div>
+          <div class="pub-links">${renderCiteBadge(pub, citation)}${linksHtml}</div>
         </li>`;
     });
     html += "</ul>";
@@ -341,18 +444,29 @@ function renderPublications(filter = "all") {
   container.innerHTML = html || "<p>No publications found for this filter.</p>";
 }
 
-function initPublicationFilters() {
+function initPublicationFilters(getCitationIndex) {
   const buttons = document.querySelectorAll(".filter-btn");
   buttons.forEach(btn => {
     btn.addEventListener("click", () => {
       buttons.forEach(b => b.classList.remove("active"));
       btn.classList.add("active");
-      renderPublications(btn.dataset.filter);
+      renderPublications(btn.dataset.filter, getCitationIndex());
     });
   });
 }
 
-document.addEventListener("DOMContentLoaded", () => {
-  renderPublications();
-  initPublicationFilters();
+document.addEventListener("DOMContentLoaded", async () => {
+  let citationIndex = null;
+  const getCitationIndex = () => citationIndex;
+
+  renderPublications("all", null);
+  initPublicationFilters(getCitationIndex);
+
+  try {
+    citationIndex = await fetchCitationIndex();
+    const active = document.querySelector(".filter-btn.active");
+    renderPublications(active ? active.dataset.filter : "all", citationIndex);
+  } catch (err) {
+    console.warn("Could not load Semantic Scholar citations:", err);
+  }
 });
