@@ -19,6 +19,7 @@ const publications = [
     links: [
       { label: "Paper", url: "https://arxiv.org/abs/2607.19137" },
       { label: "PDF", url: "https://arxiv.org/pdf/2607.19137" },
+      { label: "Deep-Breath", url: "https://deep-breath-miccai.github.io/deepbreath-2026/" },
       { label: "Poster", url: "assets/pdfs/miccai2026-deepbreath-poster.pdf" }
     ]
   },
@@ -183,6 +184,7 @@ const publications = [
     links: [
       { label: "Paper", url: "https://arxiv.org/abs/2411.18249" },
       { label: "PDF", url: "https://arxiv.org/pdf/2411.18249" },
+      { label: "RIME", url: "https://rime-miccai.github.io/index.html" },
       { label: "Poster", url: "assets/pdfs/miccai2026-rime-poster.pdf" }
     ]
   },
