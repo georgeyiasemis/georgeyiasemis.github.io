@@ -14,11 +14,12 @@ const publications = [
     year: 2026,
     title: "MIRAGE: Multi-scale Lesion-Informed Representation with Auxiliary Guidance for MRI Contrast Enhancement",
     authors: "Andrea Borghesi, Xin Wang, Jonas Teuwen, George Yiasemis",
-    venue: "arXiv preprint arXiv:2607.19137",
+    venue: "arXiv preprint arXiv:2607.19137 · Poster at Deep-Breath (MICCAI 2026)",
     type: "preprint",
     links: [
       { label: "Paper", url: "https://arxiv.org/abs/2607.19137" },
-      { label: "PDF", url: "https://arxiv.org/pdf/2607.19137" }
+      { label: "PDF", url: "https://arxiv.org/pdf/2607.19137" },
+      { label: "Poster", url: "assets/pdfs/miccai2026-deepbreath-poster.pdf" }
     ]
   },
   {
@@ -177,11 +178,12 @@ const publications = [
     year: 2024,
     title: "Deep End-to-end Adaptive k-Space Sampling, Reconstruction, and Registration for Dynamic MRI",
     authors: "George Yiasemis, Jan-Jakob Sonke, Jonas Teuwen",
-    venue: "arXiv preprint arXiv:2411.18249",
+    venue: "arXiv preprint arXiv:2411.18249 · Poster at RIME (MICCAI 2026)",
     type: "preprint",
     links: [
       { label: "Paper", url: "https://arxiv.org/abs/2411.18249" },
-      { label: "PDF", url: "https://arxiv.org/pdf/2411.18249" }
+      { label: "PDF", url: "https://arxiv.org/pdf/2411.18249" },
+      { label: "Poster", url: "assets/pdfs/miccai2026-rime-poster.pdf" }
     ]
   },
   {
