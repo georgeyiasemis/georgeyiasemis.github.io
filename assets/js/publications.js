@@ -14,13 +14,26 @@ const publications = [
     year: 2026,
     title: "MIRAGE: Multi-scale Lesion-Informed Representation with Auxiliary Guidance for MRI Contrast Enhancement",
     authors: "Andrea Borghesi, Xin Wang, Jonas Teuwen, George Yiasemis",
-    venue: "arXiv preprint arXiv:2607.19137 · Poster at Deep-Breath (MICCAI 2026)",
-    type: "preprint",
+    venue: "MAMA-SYNTH (MICCAI 2026 Workshop), LNCS 17256",
+    type: "conference",
     links: [
-      { label: "Paper", url: "https://arxiv.org/abs/2607.19137" },
-      { label: "PDF", url: "https://arxiv.org/pdf/2607.19137" },
-      { label: "Deep-Breath", url: "https://deep-breath-miccai.github.io/deepbreath-2026/" },
+      { label: "Paper", url: "https://papers.miccai.org/miccai-2026-sat/MAMA_SYNTH_004.html" },
+      { label: "PDF", url: "https://papers.miccai.org/miccai-2026-sat/paper/MAMA_SYNTH_004.pdf" },
+      { label: "OpenReview", url: "https://openreview.net/forum?id=cmL2nPVE09" },
       { label: "Poster", url: "assets/pdfs/miccai2026-deepbreath-poster.pdf" }
+    ]
+  },
+  {
+    year: 2026,
+    title: "End-to-end Adaptive k-space Sampling, Reconstruction and Registration for Dynamic MRI",
+    authors: "George Yiasemis, Jan-Jakob Sonke, Jonas Teuwen",
+    venue: "RIME (MICCAI 2026 Workshop), LNCS 17277",
+    type: "conference",
+    links: [
+      { label: "Paper", url: "https://papers.miccai.org/miccai-2026-sat/RIME_006.html" },
+      { label: "PDF", url: "https://papers.miccai.org/miccai-2026-sat/paper/RIME_006.pdf" },
+      { label: "OpenReview", url: "https://openreview.net/forum?id=lrT4gpSDZl" },
+      { label: "Poster", url: "assets/pdfs/miccai2026-rime-poster.pdf" }
     ]
   },
   {
@@ -173,19 +186,6 @@ const publications = [
     type: "journal",
     links: [
       { label: "Paper", url: "https://doi.org/10.1016/j.mri.2023.12.012" }
-    ]
-  },
-  {
-    year: 2024,
-    title: "Deep End-to-end Adaptive k-Space Sampling, Reconstruction, and Registration for Dynamic MRI",
-    authors: "George Yiasemis, Jan-Jakob Sonke, Jonas Teuwen",
-    venue: "arXiv preprint arXiv:2411.18249 · Poster at RIME (MICCAI 2026)",
-    type: "preprint",
-    links: [
-      { label: "Paper", url: "https://arxiv.org/abs/2411.18249" },
-      { label: "PDF", url: "https://arxiv.org/pdf/2411.18249" },
-      { label: "RIME", url: "https://rime-miccai.github.io/index.html" },
-      { label: "Poster", url: "assets/pdfs/miccai2026-rime-poster.pdf" }
     ]
   },
   {
