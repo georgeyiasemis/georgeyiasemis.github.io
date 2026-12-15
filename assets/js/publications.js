@@ -12,6 +12,17 @@ const publications = [
   },
   {
     year: 2026,
+    title: "A thorough review on Deep Learning approaches to 2D-to-3D Registration in Medical Imaging",
+    authors: "Andrea Borghesi, Julia van Beurden, Maarten van Alphen, Michiel van den Brekel, Luc Karssemakers, Jan-Jakob Sonke, Baris Karakullukcu, Jonas Teuwen, George Yiasemis",
+    venue: "arXiv preprint arXiv:2611.17468",
+    type: "preprint",
+    links: [
+      { label: "Paper", url: "https://arxiv.org/abs/2611.17468" },
+      { label: "PDF", url: "https://arxiv.org/pdf/2611.17468" }
+    ]
+  },
+  {
+    year: 2026,
     title: "MIRAGE: Multi-scale Lesion-Informed Representation with Auxiliary Guidance for MRI Contrast Enhancement",
     authors: "Andrea Borghesi, Xin Wang, Jonas Teuwen, George Yiasemis",
     venue: "MAMA-SYNTH (MICCAI 2026 Workshop), LNCS 17256",
@@ -19,6 +30,7 @@ const publications = [
     links: [
       { label: "Paper", url: "https://papers.miccai.org/miccai-2026-sat/MAMA_SYNTH_004.html" },
       { label: "PDF", url: "https://papers.miccai.org/miccai-2026-sat/paper/MAMA_SYNTH_004.pdf" },
+      { label: "arXiv", url: "https://arxiv.org/abs/2607.19137" },
       { label: "OpenReview", url: "https://openreview.net/forum?id=cmL2nPVE09" },
       { label: "Poster", url: "assets/pdfs/miccai2026-deepbreath-poster.pdf" }
     ]
@@ -32,6 +44,7 @@ const publications = [
     links: [
       { label: "Paper", url: "https://papers.miccai.org/miccai-2026-sat/RIME_006.html" },
       { label: "PDF", url: "https://papers.miccai.org/miccai-2026-sat/paper/RIME_006.pdf" },
+      { label: "arXiv", url: "https://arxiv.org/abs/2411.18249" },
       { label: "OpenReview", url: "https://openreview.net/forum?id=lrT4gpSDZl" },
       { label: "Poster", url: "assets/pdfs/miccai2026-rime-poster.pdf" }
     ]
@@ -94,7 +107,7 @@ const publications = [
   {
     year: 2025,
     title: "TAP-CT: 3D Task-Agnostic Pretraining of Computed Tomography Foundation Models",
-    authors: "Tim Veenboer, George Yiasemis, Eric Marcus, Vivien van Veldhuizen, Cees G.M. Snoek, Jonas Teuwen, Kevin B.W. Lipman",
+    authors: "Tim Veenboer, George Yiasemis, Eric Marcus, Vivien van Veldhuizen, Cees G.M. Snoek, Jonas Teuwen, Kevin B.W. Groot Lipman",
     venue: "Medical Imaging with Deep Learning (MIDL), PMLR 315:726–753",
     type: "conference",
     links: [
