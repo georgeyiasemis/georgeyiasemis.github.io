@@ -12,6 +12,17 @@ const publications = [
   },
   {
     year: 2026,
+    title: "Juno: a Volumetric Foundation Model for Breast MRI",
+    authors: "Vivien van Veldhuizen, Tim Veenboer, Eric Marcus, George Yiasemis, Luuk Balkenende, Ritse M. Mann, Jonas Teuwen, Kevin B.W. Groot Lipman",
+    venue: "arXiv preprint arXiv:2612.29117",
+    type: "preprint",
+    links: [
+      { label: "Paper", url: "https://arxiv.org/abs/2612.29117" },
+      { label: "PDF", url: "https://arxiv.org/pdf/2612.29117" }
+    ]
+  },
+  {
+    year: 2026,
     title: "A thorough review on Deep Learning approaches to 2D-to-3D Registration in Medical Imaging",
     authors: "Andrea Borghesi, Julia van Beurden, Maarten van Alphen, Michiel van den Brekel, Luc Karssemakers, Jan-Jakob Sonke, Baris Karakullukcu, Jonas Teuwen, George Yiasemis",
     venue: "arXiv preprint arXiv:2611.17468",
